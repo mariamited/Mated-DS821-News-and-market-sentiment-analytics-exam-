@@ -1,8 +1,6 @@
 # Mated-DS821-News-and-market-sentiment-analytics-exam-
 # Distilling LLM Sentiment into Small Models for Financial News Headlines
 
-DS821 exam project (SDU, December 2026), Mariami Tedoshvili.
-
 Can an LLM (Claude Haiku 5.5) label financial news headlines well enough to train a small, fast model? I compare Claude, FinBERT, Qwen2.5-1.5B-Instruct, Naive Bayes and DistilBERT on 281 hand-labelled headlines, on speed and cost, and on how well each predicts next-day abnormal returns.
 
 ## Notebooks (run in this order)
